@@ -3,7 +3,7 @@ html.rv-aberto,html.rv-aberto body{overflow:hidden!important}
 #roboTela{--nv:#46494e;--nv2:#2f3135;--gd:#c9a033;--gd2:#fbf3dc;--tx:#1f2937;--mu:#6b7280;--bd:#e5e7eb;--sf:#f3f4f6;--ok:#16a34a;--ruim:#dc2626;--al:#b7791f;--ia:#7c3aed;display:none;position:fixed;inset:0;z-index:2147483000;background:#f3f4f6;color:var(--tx);overflow:auto;font-family:inherit;-webkit-font-smoothing:antialiased}
 #roboTela.on{display:block}
 #roboTela *{box-sizing:border-box}
-#roboTela .rv-wrap{max-width:1320px;margin:0 auto;padding:20px 22px 30px}
+#roboTela .rv-wrap{max-width:none;margin:0;padding:18px 22px 30px}
 #roboTela .rv-top{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;background:var(--nv);color:#fff;border-radius:14px;padding:16px 20px;margin-bottom:16px}
 #roboTela .rv-top-l{display:flex;align-items:center;gap:14px;min-width:0}
 #roboTela .rv-top h1{margin:0;font-size:1.12rem;font-weight:800;color:#fff;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
@@ -91,7 +91,7 @@ html.rv-aberto,html.rv-aberto body{overflow:hidden!important}
 #roboTela .rv-radar i+i{animation-delay:1.2s}
 @keyframes rvOnda{from{transform:scale(.8);opacity:.9}to{transform:scale(1.9);opacity:0}}
 #roboTela .rv-tl{list-style:none;margin:0;padding:0 0 0 4px;max-height:560px;overflow:auto}
-#roboTela .rv-tl li{display:grid;grid-template-columns:64px 1fr;gap:10px;padding:7px 0 7px 14px;border-left:2px solid var(--bd);position:relative;font-size:.82rem}
+#roboTela .rv-tl li{display:grid;grid-template-columns:96px 1fr;gap:10px;padding:7px 0 7px 14px;border-left:2px solid var(--bd);position:relative;font-size:.82rem}
 #roboTela .rv-tl li::before{content:'';position:absolute;left:-6px;top:12px;width:10px;height:10px;border-radius:50%;background:#d1d5db;border:2px solid #fff}
 #roboTela .rv-tl li.ok::before{background:var(--ok)}#roboTela .rv-tl li.ruim::before{background:var(--ruim)}#roboTela .rv-tl li.ia::before{background:var(--ia)}#roboTela .rv-tl li.alerta::before{background:var(--gd)}#roboTela .rv-tl li.marco::before{background:var(--nv)}
 #roboTela .rv-tl li.ruim b{color:var(--ruim)}#roboTela .rv-tl li.ia b{color:var(--ia)}
@@ -172,3 +172,29 @@ html.rv-aberto,html.rv-aberto body{overflow:hidden!important}
 #roboTela .rv-kpis.k6{grid-template-columns:repeat(6,minmax(0,1fr))}
 @media(max-width:1200px){#roboTela .rv-kpis.k6{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:860px){#roboTela .rv-kpis,#roboTela .rv-kpis.k6{grid-template-columns:repeat(2,minmax(0,1fr))}#roboTela .rv-kpi:nth-child(odd){border-left:0}}
+#roboTela .rv-2i{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
+#roboTela .rv-chat>div.robo{max-width:96%}
+#roboTela .rv-hm{display:block;margin-top:5px;font:600 .72rem/1.2 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#6b7280;letter-spacing:.01em}
+#roboTela .rv-semtx{display:block;color:#9ca3af;font-size:.8rem}
+#roboTela .rv-nota{margin:0 0 8px;font-size:.75rem;color:#6b7280}
+#roboTela .rv-det{margin-top:8px;padding-top:8px;border-top:1px dashed rgba(0,0,0,.12)}
+#roboTela .rv-det.grande{border-top:0;margin-top:0;padding-top:0}
+#roboTela .rv-dl{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:6px}
+#roboTela .rv-det.grande .rv-dl{margin:10px 0 0}
+#roboTela .rv-dc{display:inline-flex;align-items:center;padding:2px 8px;border-radius:999px;background:#fff;border:1px solid #e5e7eb;font-size:.72rem;font-weight:600;color:#374151}
+#roboTela .rv-dc.ia{background:#f3e8ff;border-color:#e9d5ff;color:#6d28d9}
+#roboTela .rv-dc.alerta{background:#fef3c7;border-color:#fde68a;color:#92400e}
+#roboTela .rv-wf{display:flex;height:10px;border-radius:6px;overflow:hidden;background:#eef0f3}
+#roboTela .rv-det.grande .rv-wf{height:18px;border-radius:9px}
+#roboTela .rv-wf i,#roboTela .rv-wl b{display:block}
+#roboTela .ouvir{background:#64748b}#roboTela .repassar{background:#cbd5e1}#roboTela .pensar{background:#7c3aed}#roboTela .esperar{background:#c9a033}
+#roboTela .rv-wl{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;margin-top:6px;font-size:.72rem;color:#4b5563}
+#roboTela .rv-det.grande .rv-wl{font-size:.82rem}
+#roboTela .rv-wl span{display:inline-flex;align-items:center;gap:5px}
+#roboTela .rv-wl b{width:9px;height:9px;border-radius:3px}
+#roboTela .rv-wl em{font-style:normal;font-weight:700;color:#111827}
+#roboTela .rv-wl strong{margin-left:auto;font-size:.78rem}
+#roboTela .rv-wl strong.ok{color:#15803d}#roboTela .rv-wl strong.medio{color:#b45309}#roboTela .rv-wl strong.ruim{color:#dc2626}
+#roboTela .rv-pz{display:block;margin-top:3px;font-size:.7rem;color:#92400e}
+#roboTela .rv-tl time{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.72rem;min-width:92px}
+@media(max-width:1100px){#roboTela .rv-2i{grid-template-columns:1fr}}
